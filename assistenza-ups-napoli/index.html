@@ -201,9 +201,11 @@
             .nav-logo {
                 display: flex;
                 align-items: center;
-                gap: 0.6rem;
+                gap: 8px;
                 font-weight: 700;
-                font-size: 1rem;
+                font-size: 1.1rem;
+                letter-spacing: -0.02em;
+                white-space: nowrap;
                 color: var(--text);
                 text-decoration: none;
             }
@@ -474,9 +476,11 @@
                 background: var(--bg2);
                 border-top: 1px solid var(--border);
                 padding-block: 2rem;
-                text-align: center;
+                padding-inline: max(2rem, calc((100% - var(--max-w)) / 2 + 2rem));
+                text-align: left;
                 color: var(--text3);
                 font-size: 0.8rem;
+                line-height: 1.7;
             }
             footer strong {
                 color: var(--text2);

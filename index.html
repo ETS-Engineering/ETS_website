@@ -937,33 +937,37 @@
 
 			/* ── Footer ── */
 			footer {
+				background: var(--bg2);
 				border-top: 1px solid var(--border);
-				padding: 2rem;
-				max-width: var(--max-w);
-				margin-inline: auto;
-				display: flex;
-				justify-content: space-between;
-				align-items: center;
-				flex-wrap: wrap;
-				gap: 1rem;
+				padding-block: 2rem;
 				margin-top: 4rem;
-			}
-			.footer-copy {
-				font-size: 0.8rem;
+				text-align: left;
+				padding-inline: max(2rem, calc((100% - var(--max-w)) / 2 + 2rem));
 				color: var(--text3);
-			}
-			.footer-nav {
-				display: flex;
-				gap: 1.5rem;
-			}
-			.footer-nav a {
 				font-size: 0.8rem;
+				line-height: 1.7;
+			}
+			footer strong {
+				color: var(--text2);
+			}
+			footer a {
 				color: var(--text3);
 				text-decoration: none;
 				transition: color 0.15s;
 			}
-			.footer-nav a:hover {
+			footer a:hover {
 				color: var(--accent);
+			}
+			.footer-nav a {
+				padding: 0;
+			}
+			.footer-nav {
+				display: flex;
+				justify-content: flex-start;
+				flex-wrap: wrap;
+				gap: 0.5rem 1.5rem;
+				margin-top: 1rem;
+				padding: 0;
 			}
 
 			/* ── Responsive ── */
@@ -1036,13 +1040,7 @@
 					gap: 1.5rem;
 				}
 				footer {
-					flex-direction: column;
-					align-items: flex-start;
-					padding: 1.5rem 1.25rem;
-				}
-				.footer-nav {
-					flex-wrap: wrap;
-					gap: 1rem;
+					padding-inline: 1.25rem;
 				}
 				.hero-actions .btn {
 					flex: 1;
@@ -2364,10 +2362,12 @@
 
 		<!-- ── Footer ── -->
 		<footer>
-			<p class="footer-copy">
-				© 2015-2026 E.T.S. di Arcangelo Rosolia &amp; C. sas — P.IVA 04251630655
-				— Tutti i diritti riservati
-			</p>
+			<strong>E.T.S. di Arcangelo Rosolia &amp; C. sas</strong> — Via
+			Alcide De Gasperi 41/B, 84016 Pagani (SA)<br />
+			P.IVA 04251630655 ·
+			<a href="tel:+393404765994">+39 340 47 65 994</a> ·
+			<a href="mailto:info@ets.campania.it">info@ets.campania.it</a><br />
+			© 2026 E.T.S. sas — Tutti i diritti riservati
 			<nav class="footer-nav" aria-label="Footer">
 				<a data-page="home" href="#">Home</a>
 				<a data-page="energia" href="#">Energia</a>

@@ -45,8 +45,8 @@ a:hover{text-decoration:underline}
   background:rgb(13 15 18/.92);backdrop-filter:blur(12px);
   border-bottom:1px solid var(--border);display:flex;align-items:center;
   padding-inline:2rem;gap:2rem}
-.nav-logo{display:flex;align-items:center;gap:.6rem;font-weight:700;
-  font-size:1rem;color:var(--text);text-decoration:none}
+.nav-logo{display:flex;align-items:center;gap:8px;font-weight:700;
+  font-size:1.1rem;letter-spacing:-.02em;white-space:nowrap;color:var(--text);text-decoration:none}
 .nav-links{display:flex;gap:1.5rem;margin-left:auto}
 .nav-links a{font-size:.875rem;font-weight:500;color:var(--text2);text-decoration:none;
   transition:color .2s}
@@ -128,7 +128,8 @@ h1.blog-h1{font-size:clamp(1.6rem,4vw,2.4rem);font-weight:700;
 
 /* Footer */
 footer{background:var(--bg2);border-top:1px solid var(--border);
-  padding-block:2rem;text-align:center;color:var(--text3);font-size:.8rem}
+  padding-block:2rem;padding-inline:max(2rem,calc((100% - var(--max-w))/2 + 2rem));
+  text-align:left;color:var(--text3);font-size:.8rem;line-height:1.7}
 footer strong{color:var(--text2)}
 </style>
 </head>
