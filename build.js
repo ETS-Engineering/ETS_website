@@ -65,7 +65,6 @@ const schemaOrg = {
 			{ "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Assistenza tecnica UPS Centro-Sud Italia" } },
 		],
 	},
-	"sameAs": [],
 };
 
 const schemaWebsite = {
@@ -120,13 +119,13 @@ const schemaBreadcrumb = {
 		{ "@type": "ListItem", "position": 2, "name": "Energia & UPS", "item": `${SITE_URL}/#energia` },
 		{ "@type": "ListItem", "position": 3, "name": "Automazione Industriale", "item": `${SITE_URL}/#industria` },
 		{ "@type": "ListItem", "position": 4, "name": "Service & Assistenza", "item": `${SITE_URL}/#service` },
-		{ "@type": "ListItem", "position": 4, "name": "Contatti", "item": `${SITE_URL}/#contatti` },
+		{ "@type": "ListItem", "position": 5, "name": "Contatti", "item": `${SITE_URL}/#contatti` },
 	],
 };
 
 // ── Blocco meta da iniettare ─────────────────────────────────────────────
-const TITLE      = "Assistenza UPS e Automazione Industriale in Campania | ETS";
-const DESC       = "Assistenza per gruppi di continuità (UPS) e automazione industriale per aziende a Salerno, Napoli, Caserta, Avellino e Benevento. E.T.S. sas, Pagani (SA).";
+const TITLE      = "UPS, Gruppi di Continuità e Automazione in Campania | E.T.S.";
+const DESC       = "Assistenza e manutenzione di UPS e gruppi di continuità, più automazione industriale, a Salerno, Napoli, Caserta, Avellino e Benevento. Sede a Pagani.";
 const DESC_SHORT = "Assistenza UPS (gruppi di continuità) e automazione industriale per aziende in Campania.";
 
 const META_BLOCK = `
@@ -218,8 +217,8 @@ const BLOG_PAGES = [
   // ── GEOGRAFICHE ──────────────────────────────────────────────────────────
   {
     slug: "assistenza-ups-campania",
-    title: "Assistenza UPS in Campania | E.T.S. sas",
-    h1: "Assistenza UPS in Campania",
+    title: "Assistenza UPS e Gruppi di Continuità in Campania | E.T.S.",
+    h1: "Assistenza UPS e Gruppi di Continuità in Campania",
     desc: "Assistenza tecnica per UPS e gruppi di continuità in Campania: manutenzione, riparazione e batterie a Salerno, Napoli, Caserta, Avellino e Benevento.",
     intro: `E.T.S. sas assiste <strong>UPS e gruppi di continuità</strong> in <strong>Campania</strong>. 
 Dal 2006 lavoriamo nelle cinque province della regione (Salerno, Napoli, Caserta, Avellino e Benevento) per aziende di ogni dimensione: interventi, manutenzione preventiva e sostituzione batterie.
@@ -239,33 +238,33 @@ Siamo Centro Assistenza Tecnico Autorizzato di marchi italiani come Astrid, Borr
   },
   {
     slug: "assistenza-ups-salerno",
-    title: "Assistenza UPS Salerno e Provincia | E.T.S. sas",
-    h1: "Assistenza UPS a Salerno e Provincia",
+    title: "Assistenza UPS e Gruppi di Continuità Salerno | E.T.S.",
+    h1: "Assistenza UPS e Gruppi di Continuità a Salerno e Provincia",
     desc: "Assistenza tecnica per UPS e gruppi di continuità a Salerno e provincia. Manutenzione, riparazione e sostituzione batterie per aziende. Sede a Pagani (SA).",
     intro: `E.T.S. sas assiste <strong>UPS e gruppi di continuità a Salerno</strong> e in tutta la provincia. 
 La sede operativa è a Pagani (SA), quindi arriviamo in fretta in qualsiasi comune della provincia: dal capoluogo all'Agro Nocerino-Sarnese, dalla Costiera Amalfitana al Cilento.`,
     sections: [
       { heading: "Servizi per la provincia di Salerno", body: `Installazione nuovi UPS, manutenzione preventiva programmata, sostituzione batterie AGM e gel, riparazione di UPS guasti, verifica dell'autonomia reale, bypass manuale e trasferimento del carico. Operiamo su impianti da 500 VA fino a 400 kVA trifase.` },
       { heading: "Zone di intervento in provincia", body: `Salerno, Pagani, Nocera Inferiore, Nocera Superiore, Scafati, Battipaglia, Pontecagnano, Eboli, Cava de' Tirreni, Vietri sul Mare, Amalfi, Agropoli, Sapri, Sala Consilina, Vallo della Lucania e tutti i comuni della provincia.` },
-      { heading: "Tempi di intervento", body: `A Salerno città e nell'area metropolitana siamo disponibili in giornata. Nei comuni più distanti della provincia interveniamo entro 24 ore; con un contratto di assistenza sono possibili anche interventi urgenti h24.` },
+      { heading: "Tempi di intervento", body: `A Salerno città e nell'area metropolitana siamo disponibili in giornata. Nei comuni più distanti della provincia interveniamo entro 24 ore.` },
     ],
     geo: "Salerno",
     schema_area: "Salerno",
     faq: [
       { q: "Intervenite anche nei comuni più piccoli della provincia di Salerno?", a: "Sì, copriamo tutti i comuni della provincia, anche quelli più distanti come il Cilento e il Vallo di Diano." },
-      { q: "Offrite contratti di manutenzione programmata a Salerno?", a: "Sì. I contratti sono annuali, con visite programmate, priorità di intervento e tariffe agevolate." },
+      { q: "Fate manutenzione programmata degli UPS a Salerno?", a: "Sì. Programmiamo visite di manutenzione preventiva con verifica delle batterie. Contattaci per concordare le visite in base al tuo impianto." },
     ],
     related: ["assistenza-ups-campania","manutenzione-ups","sostituzione-batterie-ups","riparazione-ups"],
   },
   {
     slug: "assistenza-ups-napoli",
-    title: "Assistenza UPS Napoli e Area Metropolitana | E.T.S. sas",
-    h1: "Assistenza UPS a Napoli e Area Metropolitana",
+    title: "Assistenza UPS e Gruppi di Continuità Napoli | E.T.S.",
+    h1: "Assistenza UPS e Gruppi di Continuità a Napoli e Area Metropolitana",
     desc: "Assistenza tecnica per UPS e gruppi di continuità a Napoli e provincia. Installazione, manutenzione, riparazione e sostituzione batterie per aziende.",
     intro: `E.T.S. sas è centro tecnico autorizzato per <strong>UPS e gruppi di continuità a Napoli</strong> e nell'area metropolitana. 
 Lavoriamo per aziende, data center, ospedali, studi professionali e industrie manifatturiere di tutta la provincia, e la sede di Pagani (SA) è vicina.`,
     sections: [
-      { heading: "Servizi a Napoli e Hinterland", body: `Forniamo e installiamo UPS di ogni potenza, dalla protezione di singoli PC fino a impianti trifase per data center e ambienti industriali. Effettuiamo manutenzione preventiva, verifica batterie con strumentazione professionale, sostituzione batterie esauste e riparazione guasti con ricambi originali.` },
+      { heading: "Servizi a Napoli e zone limitrofe", body: `Forniamo e installiamo UPS di ogni potenza, dalla protezione di singoli PC fino a impianti trifase per data center e ambienti industriali. Effettuiamo manutenzione preventiva, verifica batterie con strumentazione professionale, sostituzione batterie esauste e riparazione guasti con ricambi originali.` },
       { heading: "Zone coperte", body: `Napoli città, Giugliano, Afragola, Acerra, Pomigliano d'Arco, Ercolano, Portici, Torre del Greco, Torre Annunziata, Castellammare di Stabia, Gragnano, Pompei, Sorrento e tutti i comuni della provincia di Napoli.` },
       { heading: "Settori serviti", body: `Industria alimentare, automotive, logistica, ospedali e cliniche private, studi notarili e legali, scuole e università, retail e GDO, data center e server room.` },
     ],
@@ -279,8 +278,8 @@ Lavoriamo per aziende, data center, ospedali, studi professionali e industrie ma
   },
   {
     slug: "assistenza-ups-caserta",
-    title: "Assistenza UPS Caserta e Provincia | E.T.S. sas",
-    h1: "Assistenza UPS a Caserta e Provincia",
+    title: "Assistenza UPS e Gruppi di Continuità Caserta | E.T.S.",
+    h1: "Assistenza UPS e Gruppi di Continuità a Caserta e Provincia",
     desc: "Assistenza tecnica per UPS e gruppi di continuità a Caserta e provincia. Manutenzione, installazione e sostituzione batterie per aziende.",
     intro: `E.T.S. sas fa <strong>assistenza UPS a Caserta</strong> e in tutta la provincia, dove lavoriamo soprattutto con aziende manifatturiere e logistiche. 
 Dalla sede di Pagani (SA) raggiungiamo Caserta in tempi rapidi con l'A30 e l'A1.`,
@@ -299,12 +298,12 @@ Dalla sede di Pagani (SA) raggiungiamo Caserta in tempi rapidi con l'A30 e l'A1.
   },
   {
     slug: "assistenza-ups-avellino",
-    title: "Assistenza UPS Avellino e Provincia | E.T.S. sas",
-    h1: "Assistenza UPS ad Avellino e Provincia",
+    title: "Assistenza UPS e Gruppi di Continuità Avellino | E.T.S.",
+    h1: "Assistenza UPS e Gruppi di Continuità ad Avellino e Provincia",
     desc: "Assistenza tecnica per UPS e gruppi di continuità ad Avellino e in Irpinia. Manutenzione, riparazione e sostituzione batterie per aziende e industrie.",
     intro: `E.T.S. sas fa <strong>assistenza UPS ad Avellino</strong> e in tutta l'Irpinia, per le aziende del distretto industriale di Nola-Acerra-Avellino, della Valle del Sabato e dell'Alta Irpinia, i cui processi critici non possono restare senza corrente.`,
     sections: [
-      { heading: "Servizi per l'Irpinia", body: `Fornitura e installazione di gruppi di continuità, manutenzione preventiva su contratto, sostituzione batterie AGM, riparazione UPS guasti con ricambi originali, verifica dell'impianto di messa a terra e consulenza sulla protezione energetica.` },
+      { heading: "Servizi per l'Irpinia", body: `Fornitura e installazione di gruppi di continuità, manutenzione preventiva, sostituzione batterie AGM, riparazione UPS guasti con ricambi originali, verifica dell'impianto di messa a terra e consulenza sulla protezione energetica.` },
       { heading: "Zone coperte in provincia", body: `Avellino, Atripalda, Mercato San Severino, Solofra, Montoro, Nusco, Calitri, Ariano Irpino, Grottaminarda, Mirabella Eclano, Lauro e tutti i comuni della provincia di Avellino.` },
       { heading: "Aziende dell'area conciaria di Solofra", body: `Solofra e Montoro ospitano il distretto conciario campano. Le concerie usano UPS per proteggere i macchinari di controllo della temperatura e i sistemi di monitoraggio delle vasche, un settore che conosciamo.` },
     ],
@@ -318,8 +317,8 @@ Dalla sede di Pagani (SA) raggiungiamo Caserta in tempi rapidi con l'A30 e l'A1.
   },
   {
     slug: "assistenza-ups-benevento",
-    title: "Assistenza UPS Benevento e Provincia | E.T.S. sas",
-    h1: "Assistenza UPS a Benevento e Provincia",
+    title: "Assistenza UPS e Gruppi di Continuità Benevento | E.T.S.",
+    h1: "Assistenza UPS e Gruppi di Continuità a Benevento e Provincia",
     desc: "Assistenza tecnica per UPS e gruppi di continuità a Benevento e provincia. Manutenzione, installazione e sostituzione batterie per aziende.",
     intro: `E.T.S. sas fa <strong>assistenza UPS a Benevento</strong> e in tutto il Sannio, un'area lontana dai grandi centri di assistenza tecnica specializzata. 
 Dal 2006 lavoriamo con le aziende beneventane con lo stesso metodo delle province più vicine alla sede.`,
@@ -331,7 +330,7 @@ Dal 2006 lavoriamo con le aziende beneventane con lo stesso metodo delle provinc
     geo: "Benevento",
     schema_area: "Benevento",
     faq: [
-      { q: "Riuscite a intervenire a Benevento rapidamente?", a: "Sì. Da Pagani si arriva a Benevento in circa un'ora con l'A16. Per le urgenze interveniamo entro 24 ore, e chi ha un contratto di assistenza ha la priorità." },
+      { q: "Riuscite a intervenire a Benevento rapidamente?", a: "Sì. Da Pagani si arriva a Benevento in circa un'ora con l'A16. Per le urgenze interveniamo entro 24 ore." },
       { q: "Fate installazioni di nuovi UPS anche a Benevento?", a: "Sì. Effettuiamo sopralluogi, progettazione e installazione di nuovi impianti UPS anche a Benevento e in tutta la provincia del Sannio." },
     ],
     related: ["assistenza-ups-campania","manutenzione-ups","riparazione-ups"],
@@ -340,14 +339,14 @@ Dal 2006 lavoriamo con le aziende beneventane con lo stesso metodo delle provinc
   // ── PER MARCHIO ──────────────────────────────────────────────────────────
   {
     slug: "assistenza-ups-borri",
-    title: "Assistenza UPS Borri in Campania | E.T.S. sas",
-    h1: "Assistenza Tecnica UPS Borri",
+    title: "Assistenza UPS Borri e Gruppi di Continuità | E.T.S.",
+    h1: "Assistenza Tecnica UPS Borri e Gruppi di Continuità",
     desc: "Assistenza per UPS Borri in Campania: manutenzione, riparazione, ricambi e batterie per i gruppi di continuità Borri. Sede a Pagani (SA).",
     intro: `E.T.S. sas è <strong>Centro Assistenza Tecnico Autorizzato Borri</strong> in Campania. 
 Borri è uno dei principali produttori italiani di UPS professionali e industriali. Come centro autorizzato abbiamo ricambi originali, la documentazione tecnica completa e personale formato da Borri, e assistiamo tutti i modelli della gamma.`,
     sections: [
       { heading: "Modelli Borri supportati", body: `B-Box (da 400 VA a 3 kVA), E3SE (da 10 a 120 kVA trifase), PowerWave (UPS modulari ad alta potenza), Ups B-PRO, Beyond G2 e tutta la gamma professionale e industriale Borri. Interveniamo anche su modelli discontinui con ricambi compatibili certificati.` },
-      { heading: "Servizi per UPS Borri", body: `Manutenzione preventiva annuale con verifica delle batterie, sostituzione batterie originali Borri, riparazione schede elettroniche, aggiornamento firmware, verifica e taratura del bypass statico, simulazione di mancanza rete per test dell'autonomia reale.` },
+      { heading: "Servizi per UPS Borri", body: `Manutenzione preventiva con verifica delle batterie, sostituzione batterie originali Borri, riparazione schede elettroniche, aggiornamento firmware, verifica e taratura del bypass statico, simulazione di mancanza rete per test dell'autonomia reale.` },
       { heading: "Garanzia e ricambi originali", body: `Come centro autorizzato eseguiamo le riparazioni in garanzia per i prodotti Borri acquistati in Campania. Forniamo ricambi originali con certificazione Borri e rilasciamo documentazione di intervento conforme alle specifiche del costruttore.` },
     ],
     geo: "Campania",
@@ -361,8 +360,8 @@ Borri è uno dei principali produttori italiani di UPS professionali e industria
   },
   {
     slug: "assistenza-ups-eaton",
-    title: "Assistenza UPS Eaton Campania | E.T.S. sas",
-    h1: "Assistenza Tecnica UPS Eaton in Campania",
+    title: "Assistenza UPS Eaton e Gruppi di Continuità | E.T.S.",
+    h1: "Assistenza Tecnica UPS Eaton e Gruppi di Continuità in Campania",
     desc: "Assistenza per UPS Eaton in Campania: manutenzione, riparazione e sostituzione batterie dei gruppi di continuità Eaton per aziende.",
     intro: `E.T.S. sas assiste gli <strong>UPS Eaton</strong> in tutta la Campania. 
 Eaton è uno dei marchi più diffusi nella protezione energetica professionale. Il nostro team conosce la gamma Eaton, dai modelli per ufficio agli UPS trifase per data center e ambienti industriali.`,
@@ -382,8 +381,8 @@ Eaton è uno dei marchi più diffusi nella protezione energetica professionale. 
   },
   {
     slug: "assistenza-ups-riello",
-    title: "Assistenza UPS Riello Campania | E.T.S. sas",
-    h1: "Assistenza Tecnica UPS Riello in Campania",
+    title: "Assistenza UPS Riello e Gruppi di Continuità | E.T.S.",
+    h1: "Assistenza Tecnica UPS Riello e Gruppi di Continuità in Campania",
     desc: "Assistenza per UPS Riello in Campania: manutenzione, riparazione e sostituzione batterie dei gruppi di continuità Riello per aziende.",
     intro: `E.T.S. sas assiste gli <strong>UPS Riello</strong> in tutta la Campania. 
 Riello UPS è un produttore italiano storico, con sede a Verona, che realizza soluzioni per ufficio, industria e grandi installazioni. Assistiamo tutti i modelli, dagli entry-level agli UPS trifase industriali.`,
@@ -403,14 +402,14 @@ Riello UPS è un produttore italiano storico, con sede a Verona, che realizza so
   },
   {
     slug: "assistenza-ups-tecnoware",
-    title: "Assistenza UPS Tecnoware Campania | E.T.S. sas",
-    h1: "Assistenza Tecnica UPS Tecnoware",
+    title: "Assistenza UPS Tecnoware e Gruppi di Continuità | E.T.S.",
+    h1: "Assistenza Tecnica UPS Tecnoware e Gruppi di Continuità",
     desc: "Assistenza per UPS Tecnoware in Campania: manutenzione, riparazione, ricambi e batterie per i gruppi di continuità Tecnoware.",
     intro: `E.T.S. sas è <strong>Centro Assistenza Tecnico Autorizzato Tecnoware</strong> in Campania. 
 Tecnoware è un produttore italiano di UPS con una gamma che va dalle protezioni per uso domestico agli UPS online trifase per uso professionale. Come centro autorizzato offriamo assistenza in garanzia e post-garanzia con ricambi originali certificati.`,
     sections: [
       { heading: "Gamma Tecnoware supportata", body: `ERA LCD, ERA PLUS, ERA XS, FGCETTAPLUS, UPS Line Interactive, UPS Online doppia conversione da 1 a 10 kVA e tutta la gamma Tecnoware professionale. Supportiamo anche il software WinPower per la gestione e il monitoraggio degli UPS Tecnoware.` },
-      { heading: "Servizi per UPS Tecnoware", body: `Installazione e configurazione, manutenzione preventiva annuale, sostituzione batterie originali Tecnoware, riparazione guasti, test di autonomia, configurazione dell'interfaccia USB/RS232 e del software di gestione per lo spegnimento automatico dei sistemi protetti.` },
+      { heading: "Servizi per UPS Tecnoware", body: `Installazione e configurazione, manutenzione preventiva, sostituzione batterie originali Tecnoware, riparazione guasti, test di autonomia, configurazione dell'interfaccia USB/RS232 e del software di gestione per lo spegnimento automatico dei sistemi protetti.` },
       { heading: "Garanzia Tecnoware", body: `In qualità di centro autorizzato, possiamo gestire le pratiche di garanzia Tecnoware, effettuare riparazioni coperte dalla garanzia del produttore e fornire la documentazione di intervento necessaria per il rispetto delle condizioni di garanzia.` },
     ],
     geo: "Campania",
@@ -426,28 +425,27 @@ Tecnoware è un produttore italiano di UPS con una gamma che va dalle protezioni
   // ── PER SERVIZIO ─────────────────────────────────────────────────────────
   {
     slug: "manutenzione-ups",
-    title: "Manutenzione UPS Campania | Contratti Annuali | E.T.S.",
-    h1: "Manutenzione UPS in Campania",
-    desc: "Manutenzione preventiva di UPS e gruppi di continuità in Campania: contratti annuali con verifica batterie e test di autonomia.",
+    title: "Manutenzione UPS e Gruppi di Continuità Campania | E.T.S.",
+    h1: "Manutenzione UPS e Gruppi di Continuità in Campania",
+    desc: "Manutenzione preventiva di UPS e gruppi di continuità in Campania: verifica delle batterie e test di autonomia.",
     intro: `La <strong>manutenzione preventiva degli UPS</strong> è ciò che mantiene l'UPS pronto quando manca la corrente. 
-E.T.S. sas propone contratti di manutenzione annuale per tutti i marchi e modelli, con interventi programmati, verifica completa delle batterie e priorità in caso di guasto.`,
+E.T.S. sas esegue manutenzione preventiva per tutti i marchi e modelli, con interventi programmati e verifica completa delle batterie.`,
     sections: [
       { heading: "Cosa comprende la manutenzione preventiva", body: `Visita tecnica programmata con verifica visiva dell'impianto, misurazione della tensione e della capacità delle batterie con strumento di test professionale, verifica del corretto funzionamento del bypass statico e manuale, test di autonomia reale simulando una mancanza rete, pulizia dei filtri e verifica delle connessioni, report scritto dell'intervento.` },
       { heading: "Perché la manutenzione regolare conta", body: `Le batterie degli UPS hanno una vita utile di 3-5 anni. Senza manutenzione, un UPS apparentemente funzionante può avere batterie esaurite che non garantiscono più l'autonomia nominale. Scoprirlo durante un blackout reale significa rischiare la perdita di dati, il blocco della produzione o il danneggiamento dei macchinari.` },
-      { heading: "Contratti di manutenzione disponibili", body: `Contratto Base: una visita annuale con report. Contratto Standard: due visite annuali con verifica batterie completa e sconto sui ricambi. Contratto Premium: visite semestrali, priorità di intervento h24, ricambi inclusi e sostituzione gratuita delle batterie a fine vita. Per un preventivo personalizzato contattaci.` },
     ],
     geo: "Campania",
     schema_area: "Campania",
     faq: [
       { q: "Con quale frequenza va fatta la manutenzione di un UPS?", a: "Per un UPS in ambiente normale si raccomanda almeno una visita annuale. Per impianti critici (server room, ospedali, industria) o in ambienti con temperature elevate, due visite annuali sono la prassi consigliata." },
-      { q: "La manutenzione preventiva comprende anche la sostituzione delle batterie?", a: "La verifica delle batterie è sempre inclusa. La sostituzione è inclusa nei contratti Premium oppure viene offerta a prezzo agevolato nei contratti Base e Standard quando le batterie risultano esaurite al test." },
+      { q: "La manutenzione preventiva comprende anche la sostituzione delle batterie?", a: "La verifica delle batterie è sempre inclusa. Se al test risultano esaurite, possiamo sostituirle: contattaci per un preventivo." },
     ],
     related: ["sostituzione-batterie-ups","riparazione-ups","assistenza-ups-campania"],
   },
   {
     slug: "riparazione-ups",
-    title: "Riparazione UPS Campania | Intervento Rapido | E.T.S.",
-    h1: "Riparazione UPS in Campania",
+    title: "Riparazione UPS e Gruppi di Continuità Campania | E.T.S.",
+    h1: "Riparazione UPS e Gruppi di Continuità in Campania",
     desc: "Riparazione di UPS e gruppi di continuità in Campania: diagnosi, ricambi, intervento in loco o in laboratorio a Pagani (SA). Tutte le marche.",
     intro: `E.T.S. sas fa <strong>riparazione di UPS</strong> in tutta la Campania: intervento presso la tua azienda oppure ritiro e riparazione nel laboratorio di Pagani (SA). 
 Lavoriamo su tutti i marchi e modelli, con ricambi originali o certificati.`,
@@ -460,14 +458,13 @@ Lavoriamo su tutti i marchi e modelli, con ricambi originali o certificati.`,
     schema_area: "Campania",
     faq: [
       { q: "Conviene riparare un UPS vecchio o comprarne uno nuovo?", a: "Dipende dall'età dell'UPS e dal costo della riparazione. Generalmente, se l'UPS ha meno di 8-10 anni e la riparazione non supera il 50-60% del valore di un UPS nuovo equivalente, la riparazione è conveniente. Ti forniamo sempre un preventivo prima di procedere." },
-      { q: "Offrite un UPS sostitutivo durante la riparazione?", a: "Per i clienti con contratto di assistenza, offriamo la possibilità di un UPS in comodato durante il periodo di riparazione, per garantire la continuità operativa della tua azienda." },
     ],
     related: ["manutenzione-ups","sostituzione-batterie-ups","assistenza-ups-campania"],
   },
   {
     slug: "sostituzione-batterie-ups",
-    title: "Sostituzione Batterie UPS Campania | E.T.S. sas",
-    h1: "Sostituzione Batterie UPS in Campania",
+    title: "Sostituzione Batterie UPS e Gruppi di Continuità | E.T.S.",
+    h1: "Sostituzione Batterie per UPS e Gruppi di Continuità in Campania",
     desc: "Sostituzione batterie per UPS e gruppi di continuità in Campania: AGM e gel, verifica dell'autonomia e smaltimento. Interventi in sede cliente.",
     intro: `Le batterie sono il componente che si consuma per primo in un UPS: quando si esauriscono, durante un blackout l'UPS non protegge più gli apparecchi. 
 E.T.S. sas fa la <strong>sostituzione delle batterie UPS</strong> in tutta la Campania, con batterie originali del costruttore o batterie AGM certificate, compatibili con i principali marchi e modelli.`,
@@ -757,7 +754,7 @@ function buildBlogPage(page) {
     <hr class="blog-divider">
     <h2>Come richiedere assistenza</h2>
     <p>Per richiedere un intervento o un preventivo contattaci al <a href="tel:+393404765994">+39 340 47 65 994</a> o scrivi a <a href="mailto:service@ets.campania.it">service@ets.campania.it</a>, indicando marca, modello e potenza (VA/kVA) del gruppo di continuità (UPS), il sintomo riscontrato e la sede dell'intervento. Con questi dati valutiamo l'intervento e concordiamo i tempi.</p>
-    <p>Un UPS (<em>Uninterruptible Power Supply</em>), o gruppo di continuità, alimenta le apparecchiature quando la rete elettrica si interrompe. Non ha a che fare con il corriere omonimo.</p>
+    <p>Un UPS (<em>Uninterruptible Power Supply</em>), o gruppo di continuità, alimenta le apparecchiature quando la rete elettrica si interrompe.</p>
     ${faqBlocks ? `<div class="faq-block"><h2>Domande frequenti</h2>${faqBlocks}</div>` : ""}
   </article>
 
@@ -832,7 +829,7 @@ function buildBlogIndex() {
 	const schema = {
 		"@context": "https://schema.org",
 		"@type": "Blog",
-		"name": "Blog E.T.S. sas — UPS e Automazione",
+		"name": "E.T.S. sas — Assistenza UPS e Gruppi di Continuità",
 		"description": "Guide tecniche, assistenza UPS per provincia e per marchio in Campania.",
 		"url": `${SITE_URL}/ups/`,
 		"publisher": { "@type": "Organization", "name": "E.T.S. sas", "url": SITE_URL },
@@ -849,12 +846,12 @@ function buildBlogIndex() {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1.0">
-  <title>Blog UPS e Automazione Industriale Campania — E.T.S. sas</title>
-  <meta name="description" content="Guide tecniche, assistenza UPS per provincia e per marchio in Campania. Borri, Eaton, Riello, Tecnoware. Manutenzione, riparazione e sostituzione batterie.">
+  <title>Gruppi di Continuità: Assistenza per Zona e Marchio | E.T.S.</title>
+  <meta name="description" content="Assistenza UPS e gruppi di continuità in Campania per provincia e marchio: Borri, Eaton, Riello, Tecnoware. Manutenzione, riparazione e batterie.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="${SITE_URL}/ups/">
   <link rel="icon" href="${SITE_URL}/common/logo.png" type="image/x-icon">
-  <meta property="og:title" content="Blog UPS Campania — E.T.S. sas">
+  <meta property="og:title" content="Gruppi di Continuità: Assistenza per Zona e Marchio | E.T.S.">
   <meta property="og:description" content="Guide tecniche su UPS, assistenza per provincia e per marchio in Campania.">
   <meta property="og:url" content="${SITE_URL}/ups/">
   <meta property="og:image" content="${OG_IMAGE}">
@@ -900,7 +897,7 @@ function buildBlogIndex() {
 
 <div class="container blog-index-hero">
   <h1 style="font-size:clamp(1.6rem,4vw,2.2rem);font-weight:700;letter-spacing:-.03em;margin-bottom:.75rem">
-    UPS e Automazione Industriale in Campania
+    UPS e Gruppi di Continuità in Campania
   </h1>
   <p style="color:var(--text2);max-width:600px">
     Guide tecniche, assistenza per provincia e per marchio. Dal 2006 siamo il punto di riferimento
