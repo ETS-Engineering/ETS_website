@@ -493,7 +493,7 @@ ul,ol{list-style:none}
 :root{
   --bg:#0d0f12;--bg2:#13161b;--bg3:#1a1e25;--card:#1e232d;
   --border:#2a303d;--accent:#00c896;--accent2:#0084ff;
-  --text:#e8eaf0;--text2:#8a9ab5;--text3:#4a566b;
+  --text:#e8eaf0;--text2:#8a9ab5;--text3:#7d8aa3;
   --red:#ff4d4d;--amber:#f59e0b;--r:10px;--r2:16px;
   --nav-h:64px;--max-w:1100px;
 }
@@ -898,10 +898,6 @@ function buildBlogIndex() {
 </nav>
 
 <div class="container blog-index-hero">
-  <p class="blog-tag">
-    <svg width="8" height="8" viewBox="0 0 8 8" aria-hidden="true"><circle cx="4" cy="4" r="3" fill="#00c896"/></svg>
-    E.T.S. sas — Guide tecniche
-  </p>
   <h1 style="font-size:clamp(1.6rem,4vw,2.2rem);font-weight:700;letter-spacing:-.03em;margin-bottom:.75rem">
     UPS e Automazione Industriale in Campania
   </h1>
