@@ -40,7 +40,7 @@
 				--accent2: #0084ff;
 				--text: #e8eaf0;
 				--text2: #8a9ab5;
-				--text3: #4a566b;
+				--text3: #7d8aa3;
 				--red: #ff4d4d;
 				--amber: #f59e0b;
 				--r: 10px;
@@ -413,12 +413,25 @@
 				background: var(--bg2);
 				padding: 1.2rem 2rem;
 			}
+			.brand-strip {
+				overflow: hidden;
+				padding-inline: 0;
+				mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+			}
+			.brand-track {
+				display: flex;
+				width: max-content;
+				animation: brand-marquee 40s linear infinite;
+			}
+			.brand-strip:hover .brand-track {
+				animation-play-state: paused;
+			}
 			.brand-list {
 				display: flex;
 				gap: 3rem;
+				padding-right: 3rem;
 				align-items: center;
-				justify-content: center;
-				flex-wrap: wrap;
+				flex-shrink: 0;
 				list-style: none;
 			}
 			.brand-list li {
@@ -427,10 +440,31 @@
 				color: var(--text3);
 				letter-spacing: 0.06em;
 				text-transform: uppercase;
+				white-space: nowrap;
 			}
 			.brand-list li.dot {
 				color: var(--border);
 				user-select: none;
+			}
+			@keyframes brand-marquee {
+				to {
+					transform: translateX(-50%);
+				}
+			}
+			@media (prefers-reduced-motion: reduce) {
+				.brand-strip {
+					overflow-x: auto;
+					mask-image: none;
+				}
+				.brand-track {
+					animation: none;
+					width: auto;
+					justify-content: center;
+					flex-wrap: wrap;
+				}
+				.brand-list[aria-hidden="true"] {
+					display: none;
+				}
 			}
 
 			/* ── Cards ── */
@@ -1456,22 +1490,22 @@
 						Centro assistenza autorizzato — Centro-Sud Italia
 					</p>
 					<h1 class="hero-heading">
-						Assistenza UPS e<br />
-						<span class="accent">Automazione</span><br />
-						per aziende in Campania
+						Assistenza UPS per chi<br />
+						<span class="accent">non può fermarsi</span><br />
+						in Campania
 					</h1>
 					<p class="hero-body">
-						Dal 2006 E.T.S. sas fornisce soluzioni professionali per UPS
-						(gruppi di continuità), continuità di energia, elettronica per automazioni e assistenza
-						specializzata on-site. Prodotti scelti, testati e assistiti
-						direttamente da noi.
+						Ospedali, industrie alimentari, aziende: i sistemi che non devono
+						mai spegnersi. Programmiamo manutenzione, controlli e sostituzione
+						batterie prima che il guasto arrivi. Centro assistenza autorizzato
+						dal 2006.
 					</p>
 					<div class="hero-actions">
-						<a class="btn btn-primary" data-page="energia" href="#"
-							>Scopri i prodotti →</a
+						<a class="btn btn-primary" data-page="contatti" href="#"
+							>Programma un intervento →</a
 						>
-						<a class="btn btn-ghost" data-page="contatti" href="#"
-							>Contattaci</a
+						<a class="btn btn-ghost" data-page="energia" href="#"
+							>Scopri i prodotti</a
 						>
 					</div>
 				</div>
@@ -1598,27 +1632,45 @@
 			</div>
 
 			<div class="brand-strip">
-				<ul class="brand-list">
-					<li>Astrid</li>
-					<li class="dot">·</li>
-					<li>Borri</li>
-					<li class="dot">·</li>
-					<li>GSC Elettronica</li>
-					<li class="dot">·</li>
-					<li>Tecnoware</li>
-					<li class="dot">·</li>
-					<li>CSB Battery</li>
-					<li class="dot">·</li>
-					<li>DKC</li>
-					<li class="dot">·</li>
-					<li>G-Tec</li>
-					<li class="dot">·</li>
-					<li>Group Manufactoring</li>
-				</ul>
+				<div class="brand-track">
+					<ul class="brand-list">
+						<li>Astrid</li>
+						<li class="dot">·</li>
+						<li>Borri</li>
+						<li class="dot">·</li>
+						<li>GSC Elettronica</li>
+						<li class="dot">·</li>
+						<li>Tecnoware</li>
+						<li class="dot">·</li>
+						<li>CSB Battery</li>
+						<li class="dot">·</li>
+						<li>DKC</li>
+						<li class="dot">·</li>
+						<li>G-Tec</li>
+						<li class="dot">·</li>
+						<li>Group Manufactoring</li>
+					</ul>
+					<ul class="brand-list" aria-hidden="true">
+						<li>Astrid</li>
+						<li class="dot">·</li>
+						<li>Borri</li>
+						<li class="dot">·</li>
+						<li>GSC Elettronica</li>
+						<li class="dot">·</li>
+						<li>Tecnoware</li>
+						<li class="dot">·</li>
+						<li>CSB Battery</li>
+						<li class="dot">·</li>
+						<li>DKC</li>
+						<li class="dot">·</li>
+						<li>G-Tec</li>
+						<li class="dot">·</li>
+						<li>Group Manufactoring</li>
+					</ul>
+				</div>
 			</div>
 
 			<div class="container section">
-				<p class="label">Cosa facciamo</p>
 				<h2 class="title">Soluzioni complete per ogni esigenza</h2>
 				<p class="subtitle">
 					Il nostro core business è la fornitura e manutenzione di sistemi di
@@ -1674,7 +1726,6 @@
 			</div>
 
 			<div class="container section">
-				<p class="label">Chi siamo</p>
 				<h2 class="title">E.T.S. sas — dal 2006 al vostro servizio</h2>
 				<p class="about-body">
 					La <span class="highlight">E.T.S. sas</span> nasce nel 2006
@@ -1709,7 +1760,6 @@
 				</dl>
 			</div>
 					<div class="container section">
-				<p class="label">Dove operiamo</p>
 				<h2 class="title">Assistenza UPS in tutta la Campania</h2>
 				<p class="about-body">
 					Assistenza, manutenzione e sostituzione batterie per gruppi di
@@ -1754,7 +1804,6 @@
 			</div>
 
 			<div class="container section">
-				<p class="label">Gamma UPS</p>
 				<h2 class="title">Il giusto UPS per ogni applicazione</h2>
 				<div class="card-grid">
 					<article class="card">
@@ -1834,7 +1883,6 @@
 			</div>
 
 			<div class="container section">
-				<p class="label">Batterie</p>
 				<h2 class="title">Gamma CSB — Alta qualità, alta efficienza</h2>
 				<p class="subtitle">
 					Forniamo una vasta gamma di batterie CSB di qualità eccellente per
@@ -1898,7 +1946,6 @@
 				</div>
 			</div>
 			<div class="container section">
-				<p class="label">Il servizio</p>
 				<h2 class="title">Prodotti e soluzioni di alta qualità</h2>
 				<p class="about-body">
 					Con la collaborazione di aziende leader nel settore industriale — un
@@ -1983,7 +2030,6 @@
 			</div>
 
 			<div class="container section">
-				<p class="label">Calcolo autonomia</p>
 				<h2 class="title">Quanto dura la mia batteria?</h2>
 				<p
 					class="muted"
@@ -2077,7 +2123,6 @@
 			</div>
 
 			<div class="container section">
-				<p class="label">FAQ tecnica</p>
 				<h2 class="title">Domande frequenti</h2>
 				<div style="max-width: 700px">
 					<div class="accord-item">
